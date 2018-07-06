@@ -1,6 +1,6 @@
 # Welcome to the zeroonecoin wiki!
 
-## To test latest 01coin sw do to build it:
+## To test latest 01coin sw, follow steps to build it:
 
 ```bash
 cd ~
