@@ -12,3 +12,12 @@ git checkout update-and-rebase-dash-0.12.2.3
 ./configure --with-gui=no
 make
 ```
+x-compile 
+```
+cd depends
+make HOST=x86_64-w64-mingw32 -j4
+cd ..
+./autogen.sh
+./configure --prefix=`pwd`/depends/x86_64-w64-mingw3
+make -j4
+```
